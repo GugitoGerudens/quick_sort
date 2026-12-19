@@ -3,7 +3,7 @@
 
 #include <utility>
 
-constexpr int kInsertionCutoff = 10;
+constexpr int kInsertionCutoff = 16;
 
 template <typename T>
 void move_swap(T& a, T& b) {

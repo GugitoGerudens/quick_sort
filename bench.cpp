@@ -297,10 +297,12 @@ int main(int argc, char** argv) {
                   << "\n";
     }
 
-    int cutoff = choose_cutoff(sizes, insertion, quick);
+    int measured = choose_cutoff(sizes, insertion, quick);
+    int cutoff = kInsertionCutoff;
     if (argc >= 2) {
         cutoff = std::atoi(argv[1]);
     }
+    std::cout << "measured " << measured << "\n";
     std::cout << "cutoff " << cutoff << "\n";
 
     write_csv("threshold.csv", sizes, insertion, quick);
